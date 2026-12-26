@@ -1,2 +1,2 @@
-# laundry-cloud-pos-releases
+y# laundry-cloud-pos-releases
 release apk
